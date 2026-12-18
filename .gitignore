@@ -1,0 +1,31 @@
+# Secrets / local env
+.dev.vars
+.dev.vars*
+!.dev.vars.example
+.env
+.env.*
+!.env.example
+
+# Dependencies & build output
+node_modules/
+.wrangler/
+dist/
+
+# Database dumps and bulk data exports
+*.dump
+*.sql.gz
+*.bak
+dump*.sql
+*_dump.sql
+*-dump.sql
+*insert*.sql
+*INSERT*.sql
+*inserts*.sql
+seed-data*.sql
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

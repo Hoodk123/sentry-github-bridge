@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the Worker name in the Cloudflare dashboard.
+  "name": "lively-wind-2436",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+
+  // Secrets are NEVER stored here. Set them in the dashboard
+  // (Settings -> Variables and Secrets) or with `wrangler secret put`.
+  // Declaring them makes deploys / `wrangler dev` fail fast if one is missing.
+  "secrets": {
+    "required": ["GITHUB_TOKEN", "SENTRY_CLIENT_SECRET"]
+  }
+
+  // Optional plain-text var to add/override routes without a code change:
+  // "vars": { "PROJECT_ROUTES_JSON": "{\"my-app\":{\"repo\":\"Hoodk123/my-app\",\"labels\":[\"bug\",\"sentry\"]}}" }
+}

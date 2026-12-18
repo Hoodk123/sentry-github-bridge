@@ -1,0 +1,5 @@
+# Copy to .dev.vars for `npm run dev`. Never commit .dev.vars.
+GITHUB_TOKEN=github_pat_replace_me
+SENTRY_CLIENT_SECRET=replace_me
+# Optional: JSON that adds/overrides routes
+# PROJECT_ROUTES_JSON={"my-app":{"repo":"Hoodk123/my-app","labels":["bug","sentry","my-app"]}}
